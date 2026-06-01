@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Biblioteca — Login</title>
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body class="login-body">
+  <div class="login-container">
+    <div class="login-logo">
+      <div class="logo-box">📚</div>
+      <h1>Biblioteca</h1>
+      <p>Sistema de Gestão de Biblioteca</p>
+    </div>
+
+    <form id="login-form" class="login-card">
+      <h2>Entrar</h2>
+      <div id="login-error" class="error-msg" style="display:none"></div>
+
+      <div class="form-group">
+        <label for="email">Email</label>
+        <input type="email" id="email" value="admin@biblioteca.com" required />
+      </div>
+
+      <div class="form-group">
+        <label for="password">Senha</label>
+        <input type="password" id="password" value="admin123" required />
+      </div>
+
+      <button type="submit" class="btn btn-primary btn-block">Entrar</button>
+
+      <p class="login-hint">
+        Credenciais de teste: admin@biblioteca.com / admin123
+      </p>
+    </form>
+  </div>
+
+  <script src="./js/data.js"></script>
+  <script src="./js/auth.js"></script>
+  <script>
+    document.getElementById('login-form').addEventListener('submit', (e) => {
+      e.preventDefault();
+      const email = document.getElementById('email').value;
+      const password = document.getElementById('password').value;
+      const errorEl = document.getElementById('login-error');
+
+      if (Auth.login(email, password)) {
+        window.location.href = './dashboard.html';
+      } else {
+        errorEl.textContent = 'Email ou senha incorretos.';
+        errorEl.style.display = 'block';
+      }
+    });
+
+    if (Auth.isAuthenticated()) {
+      window.location.href = './dashboard.html';
+    }
+  </script>
+</body>
+</html>

@@ -1,0 +1,14 @@
+C:\Users\adriano\OneDrive\Desktop\Pim3\BibliotecaConsole\bin\Debug\net8.0\BibliotecaConsole.exe
+C:\Users\adriano\OneDrive\Desktop\Pim3\BibliotecaConsole\bin\Debug\net8.0\BibliotecaConsole.deps.json
+C:\Users\adriano\OneDrive\Desktop\Pim3\BibliotecaConsole\bin\Debug\net8.0\BibliotecaConsole.runtimeconfig.json
+C:\Users\adriano\OneDrive\Desktop\Pim3\BibliotecaConsole\bin\Debug\net8.0\BibliotecaConsole.dll
+C:\Users\adriano\OneDrive\Desktop\Pim3\BibliotecaConsole\bin\Debug\net8.0\BibliotecaConsole.pdb
+C:\Users\adriano\OneDrive\Desktop\Pim3\BibliotecaConsole\obj\Debug\net8.0\BibliotecaConsole.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\adriano\OneDrive\Desktop\Pim3\BibliotecaConsole\obj\Debug\net8.0\BibliotecaConsole.AssemblyInfoInputs.cache
+C:\Users\adriano\OneDrive\Desktop\Pim3\BibliotecaConsole\obj\Debug\net8.0\BibliotecaConsole.AssemblyInfo.cs
+C:\Users\adriano\OneDrive\Desktop\Pim3\BibliotecaConsole\obj\Debug\net8.0\BibliotecaConsole.csproj.CoreCompileInputs.cache
+C:\Users\adriano\OneDrive\Desktop\Pim3\BibliotecaConsole\obj\Debug\net8.0\BibliotecaConsole.dll
+C:\Users\adriano\OneDrive\Desktop\Pim3\BibliotecaConsole\obj\Debug\net8.0\refint\BibliotecaConsole.dll
+C:\Users\adriano\OneDrive\Desktop\Pim3\BibliotecaConsole\obj\Debug\net8.0\BibliotecaConsole.pdb
+C:\Users\adriano\OneDrive\Desktop\Pim3\BibliotecaConsole\obj\Debug\net8.0\BibliotecaConsole.genruntimeconfig.cache
+C:\Users\adriano\OneDrive\Desktop\Pim3\BibliotecaConsole\obj\Debug\net8.0\ref\BibliotecaConsole.dll

@@ -1,0 +1,46 @@
+# 📚 Biblioteca Console — PIM III
+
+## Como rodar
+
+### Passo 1 — Instale o .NET (só precisa fazer uma vez)
+Acesse: https://dotnet.microsoft.com/download
+Baixe e instale o **.NET 8 SDK**
+
+---
+
+### Passo 2 — Abra o terminal dentro desta pasta
+- No Windows: clique com botão direito dentro da pasta → "Abrir no Terminal"
+  (ou "Abrir janela do PowerShell aqui")
+
+---
+
+### Passo 3 — Execute o programa
+Digite no terminal:
+
+    dotnet run
+
+---
+
+### Saída esperada:
+```
+--- GESTÃO DE BIBLIOTECA - PIM III ---
+[LIVRO] ID: 1 | Título: Estruturas de Dados | Autor: Andrew Tanenbaum
+STATUS: Em atraso. Multa acumulada: R$ 6,00
+```
+
+---
+
+## Estrutura do projeto
+```
+BibliotecaConsole/
+├── Program.cs                  ← código C# principal
+├── BibliotecaConsole.csproj    ← configuração do projeto
+└── LEIA-ME.txt                 ← este arquivo
+```
+
+## Conceitos aplicados (PIM III)
+- Abstração: classe base `ItemAcervo`
+- Herança: `Livro` estende `ItemAcervo`
+- Polimorfismo: método `ExibirDetalhes()` sobrescrito
+- Encapsulamento: lógica de multa no `AcervoController`
+- Arquitetura em camadas: Model / Controller / View
